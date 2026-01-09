@@ -1,0 +1,107 @@
+.perfilContent {
+  width: 100%;
+  animation: fadeIn 0.3s ease-in;
+  display: block; /* Aseguramos display block */
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.profileCard {
+  background: white;
+  border-radius: 8px;
+  padding: 2rem;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  border: 1px solid #e9ecef;
+  width: 100%;
+  display: block; /* Aseguramos display block */
+}
+
+.profileCard h2 {
+  margin-top: 0;
+  color: #2c3e50;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.5rem;
+  text-align: left; /* Forzamos alineación izquierda */
+}
+
+/* ... resto de estilos igual pero asegurando text-align: left donde sea necesario ... */
+
+.profileInfo {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  width: 100%;
+}
+
+.infoItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem;
+  background: #f8f9fa;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+  width: 100%;
+}
+
+.infoItem label {
+  font-weight: bold;
+  color: #495057;
+  min-width: 150px;
+  text-align: left; /* Forzamos alineación izquierda */
+}
+
+.infoItem span {
+  color: #6c757d;
+  text-align: right;
+  word-break: break-word;
+  flex: 1;
+  margin-left: 1rem;
+}
+
+.rolesSection h3, .permisosSection h3 {
+  color: #2c3e50;
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  text-align: left; /* Forzamos alineación izquierda */
+}
+
+.emptyState p {
+  margin: 0;
+  font-style: italic;
+  text-align: center; /* Este sí puede estar centrado */
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .profileCard {
+    padding: 1rem;
+  }
+  
+  .infoItem {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+  
+  .infoItem label {
+    min-width: auto;
+    text-align: left;
+  }
+  
+  .infoItem span {
+    text-align: left;
+    margin-left: 0;
+    width: 100%;
+  }
+}

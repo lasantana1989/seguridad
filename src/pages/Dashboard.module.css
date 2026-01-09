@@ -1,0 +1,90 @@
+.dashboardContainer {
+  min-height: 100vh;
+  background-color: #f8f9fa;
+  width: 100%; /* Aseguramos ancho completo */
+}
+
+.dashboardContent {
+  display: flex;
+  margin-top: 60px;
+  min-height: calc(100vh - 60px);
+  width: 100%; /* Aseguramos ancho completo */
+}
+
+/* Main Content */
+.mainContent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-left: 250px;
+  transition: margin-left 0.3s ease;
+  min-width: 0;
+  width: 100%; /* Aseguramos ancho completo */
+}
+
+.sidebarCollapsed.mainContent {
+  margin-left: 60px;
+}
+
+.contentHeader {
+  background: white;
+  padding: 1.5rem 2rem;
+  border-bottom: 1px solid #e9ecef;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  width: 100%; /* Aseguramos ancho completo */
+}
+
+.contentHeader h1 {
+  margin: 0;
+  color: #2c3e50;
+  font-size: 1.5rem;
+  font-weight: 600;
+  text-align: left; /* Forzamos alineación izquierda */
+}
+
+.content {
+  flex: 1;
+  padding: 2rem;
+  overflow-y: auto;
+  background: #f8f9fa;
+  width: 100%; /* Aseguramos ancho completo */
+  display: block; /* Eliminamos flex que pueda estar centrando */
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem;
+  color: #6c757d;
+  font-style: italic;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  width: 100%;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .mainContent {
+    margin-left: 60px;
+  }
+  
+  .contentHeader {
+    padding: 1rem;
+  }
+  
+  .contentHeader h1 {
+    font-size: 1.3rem;
+  }
+  
+  .content {
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .mainContent {
+    margin-left: 0;
+  }
+}
